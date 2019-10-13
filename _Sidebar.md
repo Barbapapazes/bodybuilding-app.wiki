@@ -1,5 +1,7 @@
 - [Overview](/Barbapapazes/bodybuilding-app/wiki/Overview)
+- [User's Wiki](/Barbapapazes/bodybuilding-app/wiki/User)
   - [Installation](/Barbapapazes/bodybuilding-app/wiki/Installation)
   - [Pages](/Barbapapazes/bodybuilding-app/wiki/Pages)
     - [Home](/Barbapapazes/bodybuilding-app/wiki/Home)
     - [About](/Barbapapazes/bodybuilding-app/wiki/About)
+- [Dev's Wiki](/Barbapapazes/bodybuilding-app/wiki/Dev)
