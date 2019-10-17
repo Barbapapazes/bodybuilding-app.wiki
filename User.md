@@ -1,1 +1,0 @@
-This wiki is dedicated to the user. Through this guide, you will learn how to use the interface of the application, to make the most of its various features.
