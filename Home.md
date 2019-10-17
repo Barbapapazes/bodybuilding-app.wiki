@@ -14,10 +14,10 @@ That's why "Sport Companion" is made, **it counts for you, and lets you focus on
 
 - [Overview](/Barbapapazes/bodybuilding-app/wiki/)
 - [What's New](/Barbapapazes/bodybuilding-app/wiki/what's-new)
-- [User's Wiki](/Barbapapazes/bodybuilding-app/wiki/User)
+- [User's Wiki](/Barbapapazes/bodybuilding-app/wiki/User's-wiki)
   - [Installation](/Barbapapazes/bodybuilding-app/wiki/User's-wiki#installation)
   - [Pages](/Barbapapazes/bodybuilding-app/wiki/User's-wiki#pages)
     - [Home](/Barbapapazes/bodybuilding-app/wiki/User's-wiki#Home)
-    - [About](/Barbapapazes/bodybuilding-app/wiki/User's-wiki#bout)
+    - [About](/Barbapapazes/bodybuilding-app/wiki/User's-wiki#about)
 - [Dev's Wiki](/Barbapapazes/bodybuilding-app/wiki/Dev)
 - [Coming](/Barbapapazes/bodybuilding-app/wiki/Coming)
