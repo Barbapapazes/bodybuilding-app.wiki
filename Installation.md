@@ -1,4 +1,4 @@
-This web page is a PWA [Progressive Web App](https://developers.google.com/web/progressive-web-apps/) !
+This web page is a PWA [(Progressive Web App)](https://developers.google.com/web/progressive-web-apps/) !
 
 So, you can install this web app to have a better experience !
 
