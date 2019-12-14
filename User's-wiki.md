@@ -46,7 +46,14 @@ You can then return to the screen by clicking on "Time" at the top right.
 
 #### Add Trainings
 
+To add a workout, press the "add trainings" button and fill the text box with the name you want to give to your workout. Once done, just press the validate button and you will see it appear below! That means it has been added!
+
 #### Manage Trainings
+
+Once a training session has been created, you will see it appear on the main "Training" page. You will then see a button "Trash" to the right of the name which allows you to delete the training. You can also add exercises to your exercise training using the "new exercise" button.
+A dialog box will then appear. Just fill it in to add this exercise to the desired location.
+
+If you wish to modify the order of the exercises within a training or modify the order of the training, you just need to use the drag & drop (on the squares for the exercises or to the left of the title for the training).
 ---
 
 ### About
