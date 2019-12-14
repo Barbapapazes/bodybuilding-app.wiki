@@ -4,7 +4,7 @@
   - [Installation](/Barbapapazes/bodybuilding-app/wiki/User's-wiki#installation)
   - [Pages](/Barbapapazes/bodybuilding-app/wiki/User's-wiki#pages)
     - [Home](/Barbapapazes/bodybuilding-app/wiki/User's-wiki#Home)
-     -[Training](/Barbapapazes/bodybuilding-app/wiki/User's-wiki#training)
+    - [Training](/Barbapapazes/bodybuilding-app/wiki/User's-wiki#training)
     - [About](/Barbapapazes/bodybuilding-app/wiki/User's-wiki#about)
 - [Dev's Wiki](/Barbapapazes/bodybuilding-app/wiki/Dev)
 - [Coming](/Barbapapazes/bodybuilding-app/wiki/Coming)
