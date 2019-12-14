@@ -38,10 +38,23 @@ Do not forget to press the "Apply" button to apply the changes!
 
 You can then return to the screen by clicking on "Time" at the top right.
 
+#### View a training
+
+---
+### Training
+> Create and Manage a training !
+
+#### Add Trainings
+
+#### Manage Trainings
 ---
 
 ### About
 > Here you will find all legal information related to the application.
 
+#### This Website
+[Go on the site](https://barbapapazes.github.io/bodybuilding-app/about/this-website)
 #### Privacy & Cookies
+[Go on the site](https://barbapapazes.github.io/bodybuilding-app/about/privacy-cookies)
 #### Terms of use
+[Go on the site](https://barbapapazes.github.io/bodybuilding-app/about/terms-of-use)
