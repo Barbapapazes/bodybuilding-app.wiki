@@ -40,6 +40,9 @@ You can then return to the screen by clicking on "Time" at the top right.
 
 #### View a training
 
+The "select a training" button allows you to display a training on the home page. You will then see all the information that you added when creating this table.
+The "Follow Training" switch allows you to follow a workout. That is to say that the countdown and the number of sets will synchronize with the table. Once the exercise is finished then it is removed from this table (but is not deleted) and the next one is synchronized, until the training is finished!
+
 ---
 ### Training
 > Create and Manage a training !
@@ -54,8 +57,8 @@ Once a training session has been created, you will see it appear on the main "Tr
 A dialog box will then appear. Just fill it in to add this exercise to the desired location.
 
 If you wish to modify the order of the exercises within a training or modify the order of the training, you just need to use the drag & drop (on the squares for the exercises or to the left of the title for the training).
----
 
+---
 ### About
 > Here you will find all legal information related to the application.
 
