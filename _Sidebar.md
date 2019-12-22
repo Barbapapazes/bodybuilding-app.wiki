@@ -6,4 +6,3 @@
     - [Training](/Barbapapazes/bodybuilding-app/wiki/User's-wiki#training)
     - [About](/Barbapapazes/bodybuilding-app/wiki/User's-wiki#about)
 - [Dev's Wiki](/Barbapapazes/bodybuilding-app/wiki/Dev)
-- [Coming](/Barbapapazes/bodybuilding-app/wiki/Coming)
